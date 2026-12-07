@@ -92,4 +92,4 @@ src/
 **Aleksa Dejanović**
 
 - GitHub: [AleksaDej00](https://github.com/AleksaDej00)
-- LinkedIn: https://www.linkedin.com/aleksa-dejanovic
+- LinkedIn: https://www.linkedin.com/in/aleksa-dejanovic

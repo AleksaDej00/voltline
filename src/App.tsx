@@ -13,13 +13,11 @@ export default function App() {
   () => localStorage.getItem("theme") === "dark"
 );
 useEffect(() => {
-  localStorage.setItem(
-    "theme",
-    darkMode ? "dark" : "light"
-  );
-}, [darkMode]);
+    localStorage.setItem("theme", darkMode ? "dark" : "light");
+    document.documentElement.classList.toggle("dark", darkMode);
+  }, [darkMode]);
   return (
-    <div className = {darkMode ? "dark" : ''}>
+    <>
       <Header 
       darkMode={darkMode} 
       setDarkMode={setDarkMode} />
@@ -34,6 +32,6 @@ useEffect(() => {
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>
-    </div>
+      </>
   );
 }

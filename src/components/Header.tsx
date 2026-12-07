@@ -16,7 +16,7 @@ export default function Header({darkMode,setDarkMode} : { darkMode: boolean; set
           <NavLink to="/favorites">Wishlist ({favoritesCount})</NavLink>
           <NavLink to="/cart">Cart ({count})</NavLink>
         </nav>
-        <button className="btn" onClick={() => {console.log('clicked'); setDarkMode(!darkMode);}}>{darkMode ? <FaSun /> : <FaMoon />}</button>
+        <button className="btn theme-btn" onClick={() => setDarkMode((d) => !d)} aria-label="toggle-dark-mode">{darkMode ? <FaSun /> : <FaMoon />}</button>
       </div>
     </header>
   );

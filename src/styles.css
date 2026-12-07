@@ -1,20 +1,24 @@
 :root{--bg:#fbfbf9;--surface:#fff;--text:#16181d;--muted:#656c78;--line:#e3e5e8;--accent:#1f4fe0;--accent-text:#fff}
-.dark {--bg:#101318;--surface:#181c23;--text:#eef0f4;--muted:#99a1ae;--line:#2a303a;--accent:#7b97ff;--accent-text:#101318;background: var(--bg);color: var(--text);min-height: 100vh;}
+.dark{--bg:#101318;--surface:#181c23;--text:#eef0f4;--muted:#99a1ae;--line:#2a303a;--accent:#7b97ff;--accent-text:#101318;color-scheme:dark}
 *{box-sizing:border-box}
-#root {min-height: 100vh;background: var(--bg);}
+html, body, #root{background:var(--bg);min-height:100vh}
 body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 "Inter",system-ui,sans-serif}
 a{color:inherit}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
 main.wrap{padding-top:24px;padding-bottom:56px}
 .bar{background:var(--surface);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
-.bar-in{display:flex;justify-content:space-between;align-items:center;height:58px}
+.bar-in{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px 12px;min-height:58px;padding-block:8px}
+nav{display:flex;gap:18px}
+nav a{text-decoration:none;color:var(--muted);white-space:nowrap}
+nav a.active{color:var(--text);font-weight:600}
+.btn.theme-btn{display:inline-flex;align-items:center;justify-content:center}
+@media (max-width:640px){.logo{order:1} .theme-btn{order:2} nav{order:3;width:100%;justify-content:space-between;gap:4px 12px;font-size:15px}}
 .logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:20px;text-decoration:none;letter-spacing:-.5px}
 .logo-icon{font-size:18px;color:#facc15;margin-top:5px;}
 .favorite-btn{position:absolute;top:12px;right:12px;border:none;background:none;cursor:pointer;font-size:1.25rem;color:#9ca3af;}
 .favorite-btn:hover{transform:scale(1.1);}
 .favorite-btn svg{pointer-events:none;}
 .favorite-btn.active{color:#ef4444}
-nav{display:flex;gap:18px}nav a{text-decoration:none;color:var(--muted)}nav a.active{color:var(--text);font-weight:600;}
 .hero{padding:40px 0 28px}.hero h1{font-size:clamp(30px,6vw,52px);line-height:1.08;letter-spacing:-1.5px;margin:0 0 10px;max-width:14em}
 .hero p{color:var(--muted);margin:0 0 20px;max-width:34em}
 h2{margin:28px 0 14px}
